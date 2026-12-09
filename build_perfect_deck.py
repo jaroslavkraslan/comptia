@@ -652,4 +652,5 @@ with open(LABS_FILE, "w", encoding="utf-8") as f:
     f.write(full_html)
 
 print(f"Generated unified presentation {TARGET_FILE} with {len(assembled_slides)} slides.")
-print(f"Synchronized {LABS_FILE}.")
+print(f"Synchro {LABS_FILE}.")
+
